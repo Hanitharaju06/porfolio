@@ -1,0 +1,313 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hanitha's personal portfolio featuring web development and machine learning projects.">
+    <title>Hanitha | Personal Portfolio</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f8f5f0;
+            color: #26344a;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #26344a;
+            padding: 18px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 28px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #f0c9a8;
+        }
+
+        a:focus-visible {
+            outline: 3px solid #c26b50;
+            outline-offset: 4px;
+        }
+
+        main {
+            width: min(100% - 32px, 1000px);
+            margin: auto;
+        }
+
+        section {
+            padding: 50px 0;
+            scroll-margin-top: 20px;
+        }
+
+        .hero {
+            text-align: center;
+            padding-top: 80px;
+            padding-bottom: 80px;
+        }
+
+        .eyebrow {
+            color: #a6533d;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        h1 {
+            font-size: clamp(2.2rem, 6vw, 3.8rem);
+            line-height: 1.2;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 24px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 24px;
+            border: 1px solid #e3d9ce;
+            border-radius: 12px;
+            overflow-wrap: anywhere;
+        }
+
+        .card h3 {
+            margin-top: 0;
+            line-height: 1.4;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 12px 22px;
+            background: #a6533d;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background: #7e3c2d;
+        }
+
+        .project-link {
+            display: inline-block;
+            margin-top: 10px;
+            color: #8d422f;
+            font-weight: bold;
+        }
+
+        #contact a {
+            color: #8d422f;
+            overflow-wrap: anywhere;
+        }
+
+        footer {
+            padding: 22px;
+            background: #26344a;
+            color: white;
+            text-align: center;
+        }
+
+        @media (max-width: 700px) {
+            nav {
+                gap: 16px;
+            }
+
+            section {
+                padding: 35px 0;
+            }
+
+            .hero {
+                padding-top: 55px;
+                padding-bottom: 55px;
+            }
+
+            h2 {
+                font-size: 1.7rem;
+            }
+
+            .card {
+                padding: 20px;
+            }
+
+            .button {
+                padding: 14px 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav aria-label="Main navigation">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="about" class="hero">
+            <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hi, I'm Hanitha</h1>
+
+            <p>
+                I am an aspiring developer interested in web development,
+                Python programming, and machine learning. I enjoy learning
+                new technologies and building practical projects.
+            </p>
+
+            <a class="button" href="#projects">Explore My Projects</a>
+        </section>
+
+        <section id="skills">
+            <h2>My Skills</h2>
+
+            <div class="cards">
+                <article class="card">
+                    <h3>HTML</h3>
+                    <p>Creating structured and accessible web pages.</p>
+                </article>
+
+                <article class="card">
+                    <h3>CSS</h3>
+                    <p>Designing attractive and responsive websites.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Python</h3>
+                    <p>Writing programs and developing data-driven applications.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Machine Learning</h3>
+                    <p>Exploring data, identifying patterns, and building predictive models.</p>
+                </article>
+
+                <article class="card">
+                    <h3>GitHub</h3>
+                    <p>Managing source code and sharing development projects.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>My Projects</h2>
+
+            <div class="cards">
+
+                <article class="card">
+                    <h3>Handwritten Character Recognition</h3>
+
+                    <p>
+                        A machine learning project designed to recognize
+                        handwritten characters from image data. It explores
+                        image preprocessing, pattern recognition, model
+                        training, and predicting characters from handwriting.
+                    </p>
+
+                    <p>
+                        <strong>Technologies:</strong>
+                        Python, image processing, machine learning.
+                    </p>
+
+                    <a class="project-link"
+                       href="https://github.com/Hanitharaju06"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        View GitHub Profile →
+                    </a>
+                </article>
+
+                <article class="card">
+                    <h3>Credit Scoring Model</h3>
+
+                    <p>
+                        A machine learning project that estimates a borrower's
+                        creditworthiness using relevant financial information.
+                        It explores data preparation, feature selection,
+                        model training, and performance evaluation to help
+                        assess credit risk.
+                    </p>
+
+                    <p>
+                        <strong>Technologies:</strong>
+                        Python, data analysis, machine learning.
+                    </p>
+
+                    <a class="project-link"
+                       href="https://github.com/Hanitharaju06"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        View GitHub Profile →
+                    </a>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <p>
+                I would love to connect, share ideas, and learn about
+                new development opportunities.
+            </p>
+
+            <p>
+                <strong>Email:</strong>
+                <a href="mailto:hanitharaju06@gmail.com">
+                    hanitharaju06@gmail.com
+                </a>
+            </p>
+
+            <p>
+                <strong>GitHub:</strong>
+                <a href="https://github.com/Hanitharaju06"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Hanitharaju06
+                </a>
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Hanitha. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
